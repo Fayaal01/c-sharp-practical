@@ -15,7 +15,7 @@ namespace @switch
 
             Console.Write("Enter second number : ");
             int num2 = Convert.ToInt32(Console.ReadLine());
-
+           
             Console.Write("Enter operator (+ or -) : ");
             int opr = Convert.ToChar(Console.ReadLine());
 
@@ -25,7 +25,7 @@ namespace @switch
             {
                 case '+':
                     result = num1 + num2;
-                    Console.WriteLine("Result : " + result);//pls change it
+                    Console.WriteLine("Result : " + result);//done
                     break;
                 case '-':
                     result = num1 - num2;

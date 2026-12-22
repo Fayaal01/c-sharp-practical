@@ -20,7 +20,7 @@ namespace If_Else
                 Console.WriteLine("Number is less than 20");
             }
             else {
-                Console.WriteLine("Number is  greatyer than or equal to 20");
+                Console.WriteLine("Number is  greatyer than or equal o 20");
             }
         }
     }
